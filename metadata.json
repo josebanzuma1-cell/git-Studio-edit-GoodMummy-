@@ -1,0 +1,8 @@
+{
+  "name": "Remix Kybando Infant  to Good Mummy",
+  "description": "An interface to manage, update, and customize content for the Kybando Infant website project to replecate a new website for Good Mummy",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
